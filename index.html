@@ -2,54 +2,42 @@
 <html>
 
 <head>
-<title>Arin Portfolio</title>
+<title>Arin choudhary Project Hub</title>
 
 <style>
 
 body{
-margin:0;
 font-family:Arial;
-background:#f4f4f4;
+background:#f2f2f2;
+margin:0;
+text-align:center;
 }
 
 header{
-background:#333;
+background:#222;
 color:white;
-text-align:center;
+padding:30px;
+}
+
+.projects{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
 padding:40px;
 }
 
-nav{
-background:#555;
-text-align:center;
-padding:10px;
+.card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
 }
 
-nav a{
-color:white;
-margin:15px;
+a{
 text-decoration:none;
-font-size:18px;
-}
-
-nav a:hover{
-color:yellow;
-}
-
-section{
-padding:40px;
-text-align:center;
-}
-
-img{
-border-radius:50%;
-}
-
-footer{
-background:#333;
-color:white;
-text-align:center;
-padding:15px;
+color:black;
 }
 
 </style>
@@ -59,42 +47,95 @@ padding:15px;
 <body>
 
 <header>
-<h1>Arin Kumar</h1>
-<p>Web Developer</p>
+<h1>Arin Project Hub</h1>
+<p>Select a project to view</p>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
+<div class="projects">
 
-<section id="home">
-<h2>Home</h2>
-<p>Welcome to my portfolio website.</p>
-</section>
+<div class="card">
+<a href="project1.html">
+<h3>Enviromental Studies</h3>
+<p>Click to view project</p>
+</a>
+</div>
 
-<section id="about">
-<h2>About Me</h2>
-<img src="photo.jpg" width="150">
-<p>Hello! Mera naam Arin hai aur main web development seekh raha hu.</p>
-</section>
+<div class="card">
+<a href="project2.html">
+<h3></h3>
+<p>Click to view project</p>
+</a>
+</div>
 
-<section id="projects">
-<h2>My Projects</h2>
-<p>1. First Website</p>
-<p>2. Portfolio Website</p>
-</section>
+<div class="card">
+<a href="project3.html">
+<h3>Project 3</h3>
+<p>Click to view project</p>
+</a>
+</div>
 
-<section id="contact">
-<h2>Contact</h2>
-<p>Email: example@gmail.com</p>
-</section>
+<div class="card">
+<a href="project4.html">
+<h3>Project 4</h3>
+<p>Click to view project</p>
+</a>
+</div>
 
-<footer>
-<p>© 2026 Arin Kumar</p>
-</footer>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Enviromental Studies</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+.container{
+background:white;
+width:400px;
+margin:100px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+padding:10px 20px;
+background:orange;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Project 1</h2>
+
+<p>Download the project PDF below.</p>
+
+<a href="project1.pdf">
+<button>Download Project</button>
+</a>
+
+<br><br>
+
+<a href="index.html">Back to Projects</a>
+
+</div>
 
 </body>
 </html>
