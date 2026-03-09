@@ -2,76 +2,6 @@
 <html>
 
 <head>
-<title>Arin Website</title>
-
-<style>
-
-body{
-margin:0;
-font-family:Arial;
-}
-
-header{
-background:black;
-color:white;
-padding:20px;
-text-align:center;
-}
-
-nav{
-background:gray;
-padding:10px;
-text-align:center;
-}
-
-nav a{
-color:white;
-margin:15px;
-text-decoration:none;
-font-size:18px;
-}
-
-section{
-padding:20px;
-text-align:center;
-}
-
-</style>
-
-</head>
-
-<body>
-
-<header>
-<h1>Welcome to My Website</h1>
-</header>
-
-<nav>
-<a href="#">Home</a>
-<a href="#">About</a>
-<a href="#">Contact</a>
-</nav>
-
-<section>
-<h2>Home</h2>
-<p>Ye meri pehli project website hai.</p>
-
-<img src="photo.jpg" width="300">
-</section>
-
-
-
-<section>
-<h2>Contact</h2>
-<p>Email: example@gmail.com</p>
-</section>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-
-<head>
 <title>Arin Portfolio</title>
 
 <style>
@@ -102,6 +32,10 @@ text-decoration:none;
 font-size:18px;
 }
 
+nav a:hover{
+color:yellow;
+}
+
 section{
 padding:40px;
 text-align:center;
@@ -130,25 +64,30 @@ padding:15px;
 </header>
 
 <nav>
-<a href="#">Home</a>
-<a href="#">About</a>
-<a href="#">Projects</a>
-<a href="#">Contact</a>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
 </nav>
 
-<section>
+<section id="home">
+<h2>Home</h2>
+<p>Welcome to my portfolio website.</p>
+</section>
+
+<section id="about">
 <h2>About Me</h2>
 <img src="photo.jpg" width="150">
 <p>Hello! Mera naam Arin hai aur main web development seekh raha hu.</p>
 </section>
 
-<section>
+<section id="projects">
 <h2>My Projects</h2>
 <p>1. First Website</p>
 <p>2. Portfolio Website</p>
 </section>
 
-<section>
+<section id="contact">
 <h2>Contact</h2>
 <p>Email: example@gmail.com</p>
 </section>
